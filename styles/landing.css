@@ -1,102 +1,181 @@
 
+:root {
+	--type-xl:calc(var(--type-base) * 4.5);
+	--type-L:calc(var(--type-base) * 2.5);
+	--type-M:calc(var(--type-base) * 1.5);
+	--type-base:1rem;
+	--type-S:calc(var(--type-base)*0.8);
 
-a{
-	text-decoration: underline;
+	--color-bg: white;
+	--color-fg: black;
+
+	--space-S:calc(var(--space-M)*0.5);
+	--space-M: 1.5rem;
+	--space-L:calc(var(--space-M)*2);
+	--space-XL:calc(var(--space-M)*5);
+
+	--display:"Archivo black", sans-serif;
+	--base:"Open Sans", sans-serif;
 }
 
-em{
-	font-style: italic;
+
+
+/*-----------FONTS-------------*/
+
+.archivo-black-regular {
+  font-family: "Archivo Black", sans-serif;
+  font-weight: 400;
+  font-style: normal;
 }
 
-mark{
-	background: white;
-	color: black;
+.open-sans-<uniquifier> {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
 }
 
-i{
-font-style: italic;
-font-family:var(--form-display);
-}
 
 body {
 	font-family: var(--base);
 }
 
-h1{
-	font-size: var(--type-xl);
-	padding-block: var(--space-XL);
-	padding-inline: var(--space-M);
-	font-family:var(--display);
-	word-spacing: var(--space-S);
-	mix-blend-mode: difference;
-}
+/* F/F LOGO WILL BE AN SVG */
 
-h2{
- font-size: var(--type-L);
-}
+/* ----------nav---------- */
 
-h3{
- font-size: var(--type-M);
-}
-
-article {
-margin-block-start: var(--space-L);
-font-size: var(--type-base);
-p {
-		line-height: 1.6;
-		margin-block: var(--space-L);
-		padding:var(--space-S);
-	}
+header {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: var(--space-S);
+	padding: var(--space-S);
 }
 
 nav{
-	display: inline-flex;
-	padding-block: var(--space-M);
-	a{
-		padding:var(--space-M);
-		color:var(--color-bg);
-		background:var(--color-fg);
-		border: var(--color-bg) 0.5rem solid;
-		text-decoration: none;
+	ul{
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: var(--space-S);
 	}
-	
-}
 
-blockquote{
-	text-align: left;
+	a{
+	display:inline-block;
+	padding: var(--space-S);
 	font-family: var(--display);
-	font-size: var(--type-M);
-	padding-block: var(--space-L);
-	padding-inline: var(--space-L);
-	line-height:2rem;
-	color:black;
-	background: white;
-	border-right: black 5rem solid;
-	margin-block: var(--space-XL);
+	font-size: var(--type-S);
+	text-transform: uppercase;
+	text-decoration: none;
+	color: var(--color-bg);
+	background: var(--color-fg);
+	border: var(--color-bg) 0.2rem solid;
+	}
+
+	a:hover,a:focus-visible {
+		background: var(--color-bg);
+		color:var(--color-fg);
+	}
 }
 
-blockquote:nth-of-type(even){
-	border-right:0;
-	border-left: black 5rem solid;
-}
 
-footer{
+/*------------------- HEADINGS -----------------------*/
+
+/* HERO TITLE */
+
+h1{
+	font-family:var(--display);
+	font-size: var(--type-xl);
+	text-transform: uppercase;
+	color: var(--color-fg);
+	mix-blend-mode: difference;
 	padding-block: var(--space-XL);
 	padding-inline: var(--space-M);
-	.author{
+	span {
+		display: block;              /* each span gets its own line */
+	}
+}
+
+/* SUBHEADINGS */
+h2{
+	font-family: var(--display);
+	text-transform: uppercase;
+	margin-block: var(--space-M);
+	margin-inline: var(--space-M);
 	font-size: var(--type-L);
-	font-family:var(--display);
-	word-spacing: var(--space-S);
-	color: white;
-	mix-blend-mode: difference;
+}
+
+h3{
+	font-family: var(--display);
+	text-transform: uppercase;
+	margin-block: var(--space-M);
+	margin-inline: var(--space-M);
+	font-size: var(--type-M);
+}
+
+/* ---------------------INTRO----------------- */
+
+main {
+	margin-block: var(--space-XL);
+	background: var(--color-fg);
+	color: var(--color-bg);
+	padding-block: var(--space-M);
+	padding-block-end: var(--space-XL);
+
+	p{
+	padding-block:var(--space-M);
+	padding-inline: var(--space-M);
+	line-height: 2;
+	}
+
+	ul{
+		margin-top: var(--space-XL);
+		display: flex;
+		flex-direction: column;
+		gap: calc(var(--space-XL)*1.5);
+
+		li{
+			background: var(--color-bg);
+			color: var(--color-fg);
+			border-left: 7rem black solid;
+		}
+
+		p{
+			padding-block:var(--space-S);
+		}
+	}
+}
+
+/* ----------------FOOTER------------------------ */
+footer{
+	section {
+		margin-block-start: var(--space-XL);
+		padding-inline: var(--space-M);
+		p{
+			display: flex;
+			flex-direction: column;
+		}
+	}
+
+
+
+	a {
+		padding: var(--space-S);
+		margin-inline:var(--space-M);
+		font-family: var(--display);
+		font-size: var(--type-S);
+		text-transform: uppercase;
+		text-decoration: none;
+		color: var(--color-fg);
+		background: var(--color-bg);
+		border: var(--color-fg) 0.2rem solid;
 	}
 }
 
 
-
-
-
-/* -----------------desktop--------------------*/
+/* ------------------DESKTOP--------------------- */
 
 @media (min-width: 48rem) {
 	:root {
@@ -110,19 +189,19 @@ footer{
 		--space-XL: calc(var(--space-M) * 3);
 	}
 
-	article{
+	/*----------- NAV DESKTOP -------------*/
+
+	header {
+		padding: var(--space-M);
+	}
+
+	nav ul { flex-direction: row; }
+
+	main{
 		p{
-			margin-inline: var(--space-L);
+			padding-inline:var(--space-XL);
 		}
+
 	}
-
-	blockquote{
-	border-left: white 20rem solid;
-	}
-
-	blockquote:nth-of-type(even){
-	border-right: black 20rem solid;
 }
-}
-
 

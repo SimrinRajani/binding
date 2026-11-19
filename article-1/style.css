@@ -1,0 +1,165 @@
+
+:root {
+	--type-xl:calc(var(--type-base) * 4.5);
+	--type-L:calc(var(--type-base) * 3);
+	--type-M:calc(var(--type-base) * 1.5);
+	--type-base:1rem;
+	--type-S:calc(var(--type-base)*0.8);
+
+	--color-bg: white;
+	--color-fg: black;
+
+	--space-S:calc(var(--space-M)*0.5);
+	--space-M: 1.5rem;
+	--space-L:calc(var(--space-M)*2);
+	--space-XL:calc(var(--space-M)*5);
+
+	--display:"Archivo black", sans-serif;
+	--base:"Open Sans", sans-serif;
+}
+
+
+
+/*-----------FONTS-------------*/
+
+.archivo-black-regular {
+  font-family: "Archivo Black", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.open-sans-<uniquifier> {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+
+body {
+	font-family: var(--base);
+	background:var(--color-fg);
+	color: var(--color-bg);
+}
+
+/* F/F LOGO WILL BE AN SVG */
+
+/* ----------nav---------- */
+
+header {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: var(--space-S);
+	padding: var(--space-S);
+}
+
+nav{
+	ul{
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: var(--space-S);
+	}
+
+	a{
+	display:inline-block;
+	padding: var(--space-S);
+	font-family: var(--display);
+	font-size: var(--type-S);
+	text-transform: uppercase;
+	text-decoration: none;
+	color: var(--color-bg);
+	background: var(--color-fg);
+	border: var(--color-bg) 0.2rem solid;
+	}
+
+	a:hover,a:focus-visible {
+		background: var(--color-bg);
+		color:var(--color-fg);
+	}
+}
+
+
+/*------------------- HEADINGS -----------------------*/
+
+/* HERO TITLE */
+
+h1{
+	font-family:var(--display);
+	font-size: var(--type-xl);
+	text-transform: uppercase;
+	color: var(--color-fg);
+	mix-blend-mode: difference;
+	padding-block: var(--space-XL);
+	padding-inline: var(--space-M);
+	span {
+		display: block;              /* each span gets its own line */
+	}
+}
+
+/* SUBHEADINGS */
+h2{
+	font-family: var(--display);
+	text-transform: uppercase;
+	margin-block: var(--space-M);
+	font-size: var(--type-L);
+}
+
+h3{
+	font-family: var(--display);
+	text-transform: uppercase;
+	margin-block: var(--space-M);
+	font-size: var(--type-M);
+}
+
+/* ---------------------MAIN ARTICLE----------------- */
+
+main{
+	margin-block: var(--space-XL);
+}
+
+article {
+	p{
+	max-width: 38rem;
+	margin-block:var(--space-M);
+	padding-inline: var(--space-M);
+	line-height: 1.6;
+	}
+}
+
+
+
+
+
+/* ------------------DESKTOP--------------------- */
+
+@media (min-width: 48rem) {
+	:root {
+		--type-base: 1rem;
+		--type-xl: clamp(5rem, 13vw, 14rem);
+		--type-L: clamp(4rem, 10vw, 5rem);
+		--type-M: clamp(1.5rem, 3vw, 3rem);
+
+		--space-M: 2rem;
+		--space-L: calc(var(--space-M) * 3);
+		--space-XL: calc(var(--space-M) * 3);
+	}
+
+	/*----------- NAV DESKTOP -------------*/
+
+	header {
+		padding: var(--space-M);
+	}
+
+	nav ul { flex-direction: row; }
+
+	article{
+		p{
+			margin-inline: var(--space-L);
+		}
+	}
+}
+
