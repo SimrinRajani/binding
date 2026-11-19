@@ -1,37 +1,128 @@
 
-:root {
-	--type-xl:calc(var(--type-M) * 8);
-	--type-L: calc(var(--type-M) * 3);
-	--type-M: 1rem;
-
-	--color-fg: black;
-	--color-bg: white;
-}
-
-body {
-	font-family: Arial, Helvetica, sans-serif;
-	font-size: var(--type-M);
-
-}
-
-h1{
- font-size: var(--type-L);
- font-weight: bolder ;
- padding-inline:1rem;
-}
-
-header,main,footer{
-	padding-inline:3rem;
-}
 
 a{
 	text-decoration: underline;
 }
 
-.top-line {
-background-color: black;
-color:white;
-font-size:var(--type-M);
-padding-block: 4rem;
-padding-inline: 2rem;
+em{
+	font-style: italic;
 }
+
+mark{
+	background: white;
+	color: black;
+}
+
+i{
+font-style: italic;
+font-family:var(--form-display);
+}
+
+body {
+	font-family: var(--base);
+}
+
+h1{
+	font-size: var(--type-xl);
+	padding-block: var(--space-XL);
+	padding-inline: var(--space-M);
+	font-family:var(--display);
+	word-spacing: var(--space-S);
+	mix-blend-mode: difference;
+}
+
+h2{
+ font-size: var(--type-L);
+}
+
+h3{
+ font-size: var(--type-M);
+}
+
+article {
+margin-block-start: var(--space-L);
+font-size: var(--type-base);
+p {
+		line-height: 1.6;
+		margin-block: var(--space-L);
+		padding:var(--space-S);
+	}
+}
+
+nav{
+	display: inline-flex;
+	padding-block: var(--space-M);
+	a{
+		padding:var(--space-M);
+		color:var(--color-bg);
+		background:var(--color-fg);
+		border: var(--color-bg) 0.5rem solid;
+		text-decoration: none;
+	}
+	
+}
+
+blockquote{
+	text-align: left;
+	font-family: var(--display);
+	font-size: var(--type-M);
+	padding-block: var(--space-L);
+	padding-inline: var(--space-L);
+	line-height:2rem;
+	color:black;
+	background: white;
+	border-right: black 5rem solid;
+	margin-block: var(--space-XL);
+}
+
+blockquote:nth-of-type(even){
+	border-right:0;
+	border-left: black 5rem solid;
+}
+
+footer{
+	padding-block: var(--space-XL);
+	padding-inline: var(--space-M);
+	.author{
+	font-size: var(--type-L);
+	font-family:var(--display);
+	word-spacing: var(--space-S);
+	color: white;
+	mix-blend-mode: difference;
+	}
+}
+
+
+
+
+
+/* -----------------desktop--------------------*/
+
+@media (min-width: 48rem) {
+	:root {
+		--type-base: 1rem;
+		--type-xl: clamp(5rem, 13vw, 14rem);
+		--type-L: clamp(4rem, 10vw, 5rem);
+		--type-M: clamp(1.5rem, 3vw, 3rem);
+
+		--space-M: 2rem;
+		--space-L: calc(var(--space-M) * 3);
+		--space-XL: calc(var(--space-M) * 3);
+	}
+
+	article{
+		p{
+			margin-inline: var(--space-L);
+		}
+	}
+
+	blockquote{
+	border-left: white 20rem solid;
+	}
+
+	blockquote:nth-of-type(even){
+	border-right: black 20rem solid;
+}
+}
+
+
