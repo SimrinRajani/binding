@@ -132,6 +132,33 @@ article {
 
 
 
+/* ----------------FOOTER------------------------ */
+footer{
+	section {
+		margin-block-start: var(--space-XL);
+		padding-inline: var(--space-M);
+		p{
+			display: flex;
+			flex-direction: column;
+		}
+	}
+
+
+
+	a {
+		padding: var(--space-S);
+		margin-inline:var(--space-M);
+		font-family: var(--display);
+		font-size: var(--type-S);
+		text-transform: uppercase;
+		text-decoration: none;
+		color: var(--color-fg);
+		background: var(--color-bg);
+		border: var(--color-fg) 0.2rem solid;
+	}
+}
+
+
 /* ------------------DESKTOP--------------------- */
 
 @media (min-width: 48rem) {
@@ -154,10 +181,10 @@ article {
 
 	nav ul { flex-direction: row; }
 
-	article{
+	main{
 		p{
-			margin-inline: var(--space-L);
+			padding-inline:var(--space-XL);
 		}
+
 	}
 }
-

@@ -1,165 +1,119 @@
-
-:root {
-	--type-xl:calc(var(--type-base) * 4.5);
-	--type-L:calc(var(--type-base) * 3);
-	--type-M:calc(var(--type-base) * 1.5);
-	--type-base:1rem;
-	--type-S:calc(var(--type-base)*0.8);
-
-	--color-bg: white;
-	--color-fg: black;
-
-	--space-S:calc(var(--space-M)*0.5);
-	--space-M: 1.5rem;
-	--space-L:calc(var(--space-M)*2);
-	--space-XL:calc(var(--space-M)*5);
-
-	--display:"Archivo black", sans-serif;
-	--base:"Open Sans", sans-serif;
-}
-
-
-
-/*-----------FONTS-------------*/
-
-.archivo-black-regular {
-  font-family: "Archivo Black", sans-serif;
-  font-weight: 400;
-  font-style: normal;
-}
-
-.open-sans-<uniquifier> {
-  font-family: "Open Sans", sans-serif;
-  font-optical-sizing: auto;
-  font-weight: <weight>;
-  font-style: normal;
-  font-variation-settings:
-    "wdth" 100;
-}
-
-
-body {
-	font-family: var(--base);
-	background:var(--color-fg);
-	color: var(--color-bg);
-}
-
-/* F/F LOGO WILL BE AN SVG */
-
-/* ----------nav---------- */
+/* ----------HEADER---------- */
 
 header {
-	display: flex;
-	flex-direction: column;
-	align-items: flex-start;
-	gap: var(--space-S);
-	padding: var(--space-S);
-}
-
-nav{
-	ul{
-	display: flex;
-	flex-direction: column;
-	align-items: flex-start;
-	gap: var(--space-S);
-	}
-
-	a{
-	display:inline-block;
-	padding: var(--space-S);
-	font-family: var(--display);
-	font-size: var(--type-S);
-	text-transform: uppercase;
-	text-decoration: none;
+	min-height: 100vh;
+	background: linear-gradient(to right, var(--color-fg) 50%, var(--color-bg) 50%);
+	a {
 	color: var(--color-bg);
-	background: var(--color-fg);
-	border: var(--color-bg) 0.2rem solid;
-	}
-
-	a:hover,a:focus-visible {
-		background: var(--color-bg);
-		color:var(--color-fg);
-	}
+	text-decoration: none;
 }
-
-
-/*------------------- HEADINGS -----------------------*/
+}
 
 /* HERO TITLE */
 
-h1{
-	font-family:var(--display);
-	font-size: var(--type-xl);
-	text-transform: uppercase;
-	color: var(--color-fg);
-	mix-blend-mode: difference;
-	padding-block: var(--space-XL);
-	padding-inline: var(--space-M);
-	span {
-		display: block;              /* each span gets its own line */
+h1 {
+	color: var(--color-bg);      /* white, so it flips across the split */
+
+	span:nth-child(2),
+	span:nth-child(3) {
+		display: inline-block;   /* "on" + "A" share a line */
+	}
+
+	span:nth-child(2) {
+		margin-left: 6rem;
+	}
+
+	span:nth-child(4) {
+		margin-left: 0.5rem;
 	}
 }
 
-/* SUBHEADINGS */
 h2{
-	font-family: var(--display);
-	text-transform: uppercase;
-	margin-block: var(--space-M);
-	font-size: var(--type-L);
+	margin-inline: var(--space-M);
 }
 
-h3{
-	font-family: var(--display);
-	text-transform: uppercase;
-	margin-block: var(--space-M);
-	font-size: var(--type-M);
-}
+/* ---------------------ARTICLE----------------- */
 
-/* ---------------------MAIN ARTICLE----------------- */
+main {
+	background: var(--color-fg);
+	color: var(--color-bg);
+	padding-block: var(--space-XL);
 
-main{
-	margin-block: var(--space-XL);
-}
+	> a {
+		display: block;
+		width: fit-content;
+		margin: 0 auto var(--space-XL);
+		font-family: var(--display);
+		font-size: var(--type-S);
+		text-transform: uppercase;
+	}
 
-article {
-	p{
-	max-width: 38rem;
-	margin-block:var(--space-M);
-	padding-inline: var(--space-M);
-	line-height: 1.6;
+	p {
+		padding-block: var(--space-M);
+		padding-inline: var(--space-M);
+		line-height: 2;
+	}
+
+	mark {
+		background: var(--color-bg);
+		color: var(--color-fg);
+	}
+
+	blockquote {
+		margin-block: var(--space-XL);
+		padding: var(--space-L) var(--space-M);
+		font-family: var(--display);
+		font-size: var(--type-M);
+		text-transform: uppercase;
+		background: var(--color-bg);
+		color: var(--color-fg);
+		margin-inline: var(--space-M);
 	}
 }
 
+/* ----------------FOOTER------------------------ */
 
+footer {
+	padding: var(--space-XL) var(--space-M);
+	background: linear-gradient(to right, var(--color-bg) 50%, var(--color-fg) 50%);
 
+	a {
+		display: inline-block;
+		padding: var(--space-S);
+		font-family: var(--display);
+		font-size: var(--type-S);
+		text-transform: uppercase;
+		text-decoration: none;
+		color: var(--color-fg);
+		background: var(--color-bg);
+		border: var(--color-fg) 0.2rem solid;
+	}
 
+	p {
+		font-family: var(--display);
+		text-transform: uppercase;
+		margin-block-start: var(--space-XL);
+		max-width: 45%;          /* credits stay on the white half */
+	}
+
+	p:last-of-type {
+		max-width: none;
+		font-size: var(--type-L);
+		color: var(--color-bg);
+		mix-blend-mode: difference;   /* name flips across the split */
+	}
+}
 
 /* ------------------DESKTOP--------------------- */
 
 @media (min-width: 48rem) {
-	:root {
-		--type-base: 1rem;
-		--type-xl: clamp(5rem, 13vw, 14rem);
-		--type-L: clamp(4rem, 10vw, 5rem);
-		--type-M: clamp(1.5rem, 3vw, 3rem);
+	main {
+		p {
+			padding-inline: var(--space-XL);
+		}
 
-		--space-M: 2rem;
-		--space-L: calc(var(--space-M) * 3);
-		--space-XL: calc(var(--space-M) * 3);
-	}
-
-	/*----------- NAV DESKTOP -------------*/
-
-	header {
-		padding: var(--space-M);
-	}
-
-	nav ul { flex-direction: row; }
-
-	article{
-		p{
-			margin-inline: var(--space-L);
+		blockquote {
+			max-width: 70%;
 		}
 	}
 }
-
