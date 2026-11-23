@@ -6,8 +6,8 @@
 	--type-base:1rem;
 	--type-S:calc(var(--type-base)*0.8);
 
-	--color-bg: white;
-	--color-fg: black;
+	--color-bg: #EEEEEA;
+	--color-fg: #111;
 
 	--space-S:calc(var(--space-M)*0.5);
 	--space-M: 1.5rem;
@@ -28,7 +28,7 @@
   font-style: normal;
 }
 
-.open-sans-<uniquifier> {
+.open-sans{
   font-family: "Open Sans", sans-serif;
   font-optical-sizing: auto;
   font-weight: <weight>;
