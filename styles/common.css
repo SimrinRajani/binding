@@ -20,6 +20,7 @@
 	--space-heading:calc(var(--space-m)*4);
 	--space-nav:calc(var(--space-m)*2);
 	--gutter:calc(var(--space-m)*0.05);
+	--space-xs:calc(var(--space-m)*0.005);
 	--space-s:calc(var(--space-m)*0.5);;
 	--space-m:1rem;
 	--space-l:calc(var(--space-m)*5);
