@@ -1,24 +1,29 @@
+:root{
+	/* COLOR */
+	--color-light:#f3f4ed;
+	--color-dark:#0d0c0c;
 
-:root {
-	--type-xl:calc(var(--type-base) * 4.5);
-	--type-L:calc(var(--type-base) * 3);
-	--type-M:calc(var(--type-base) * 1.5);
-	--type-base:1rem;
-	--type-S:calc(var(--type-base)*0.8);
-
-	--color-bg: #EEEEEA;
-	--color-fg: #111;
-
-	--space-S:calc(var(--space-M)*0.5);
-	--space-M: 1.5rem;
-	--space-L:calc(var(--space-M)*2);
-	--space-XL:calc(var(--space-M)*5);
-
+	/* FONT FAMILY */
 	--display:"Archivo black", sans-serif;
 	--base:"Open Sans", sans-serif;
+
+	/* FONT SIZE */
+	--base-type:1rem;
+	--type-xs:calc(var(--base-type)*0.75);
+	--type-m:calc(var(--base-type)*1.5);
+	--type-l:calc(var(--base-type)*2);
+	--type-xl:calc(var(--base-type)*4.5);
+	--type-title:calc(var(--base-type)*6);
+
+	/* SPACE */
+	--space-hero:calc(var(--space-m)*10);
+	--space-heading:calc(var(--space-m)*4);
+	--space-nav:calc(var(--space-m)*2);
+	--gutter:calc(var(--space-m)*0.05);
+	--space-s:calc(var(--space-m)*0.5);;
+	--space-m:1rem;
+	--space-l:calc(var(--space-m)*5);
 }
-
-
 
 /*-----------FONTS-------------*/
 
@@ -40,46 +45,48 @@
 
 body {
 	font-family: var(--base);
+	font-size: var(--base-type);
+	line-height: 1.6;
+	background: var(--color-light);
+	color: var(--color-dark);
 }
 
 /* F/F LOGO WILL BE AN SVG */
 
 /* ----------nav---------- */
+nav {
+	position: sticky;
+	top: 0;
+	z-index: 10;
+	padding-inline: var(--space-s);
+	background: var(--color-dark);
+	color: var(--color-light);
+	padding-block: var(--space-m);
 
-header {
-	display: flex;
-	flex-direction: column;
-	align-items: flex-start;
-	gap: var(--space-S);
-	padding: var(--space-S);
+	ul {
+		display: flex;
+		gap: calc(var(--space-s) * 0.5);
+	}
+
+	a {
+		display: inline-block;
+		padding: var(--space-s);
+		margin-inline: var(--space-xs);
+		font-family: var(--display);
+		font-size: var(--type-xs);
+		line-height: 1;
+		white-space: nowrap;
+		text-transform: uppercase;
+		text-decoration: none;
+		color: var(--color-light);
+		border: 0.1rem solid var(--color-light);
+	}
+
+	li:first-child a {
+		border: none;
+		padding-inline: var(--space-m);
+	}
 }
-
-nav{
-	ul{
-	display: flex;
-	flex-direction: column;
-	align-items: flex-start;
-	gap: var(--space-S);
-	}
-
-	a{
-	display:inline-block;
-	padding: var(--space-S);
-	font-family: var(--display);
-	font-size: var(--type-S);
-	text-transform: uppercase;
-	text-decoration: none;
-	color: var(--color-bg);
-	background: var(--color-fg);
-	border: var(--color-bg) 0.2rem solid;
-	}
-
-	a:hover,a:focus-visible {
-		background: var(--color-bg);
-		color:var(--color-fg);
-	}
-}
-
 
 /*------------------- HEADINGS -----------------------*/
 
@@ -163,14 +170,21 @@ footer{
 
 @media (min-width: 48rem) {
 	:root {
-		--type-base: 1rem;
-		--type-xl: clamp(5rem, 13vw, 14rem);
-		--type-L: clamp(4rem, 10vw, 5rem);
-		--type-M: clamp(1.5rem, 3vw, 3rem);
+		/* FONT SIZE */
+	--type-xs:clamp(0.9rem, 0.75vw, 0.5rem);
+	--type-m:clamp(1.5rem, 3vw, 3rem);
+	--type-l:clamp(4rem, 10vw, 5rem);
+	--type-xl:clamp(5rem, 10vw, 10rem);
+	--type-title:clamp(6rem, 12vw, 12rem);
 
-		--space-M: 2rem;
-		--space-L: calc(var(--space-M) * 3);
-		--space-XL: calc(var(--space-M) * 3);
+	/* SPACE */
+	--space-hero:calc(var(--space-m)*10);
+	--space-heading:calc(var(--space-m)*4);
+	--space-nav:calc(var(--space-m)*2);
+	--gutter:calc(var(--space-m)*0.05);
+	--space-s:calc(var(--space-m)*0.5);;
+	--space-m:1rem;
+	--space-l:calc(var(--space-m)*5);
 	}
 
 	/*----------- NAV DESKTOP -------------*/
@@ -179,7 +193,23 @@ footer{
 		padding: var(--space-M);
 	}
 
-	nav ul { flex-direction: row; }
+	nav {
+
+		a{
+			margin-inline: var(--space-s);
+
+			&:hover, &:focus-visible {
+				background: var(--color-light);
+				color: var(--color-dark);
+			}
+		}
+		li:first-child a {
+			&:hover, &:focus-visible {
+				background: var(--color-dark);
+				color: var(--color-light);
+			}
+		}
+	}
 
 	main{
 		p{
