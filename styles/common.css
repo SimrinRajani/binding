@@ -19,11 +19,12 @@
 	--space-hero:calc(var(--space-m)*10);
 	--space-heading:calc(var(--space-m)*4);
 	--space-nav:calc(var(--space-m)*2);
-	--gutter:calc(var(--space-m)*0.05);
+	--gutter:calc(var(--space-m)*0.5);
 	--space-xs:calc(var(--space-m)*0.005);
-	--space-s:calc(var(--space-m)*0.5);;
+	--space-s:calc(var(--space-m)*0.5);
 	--space-m:1rem;
-	--space-l:calc(var(--space-m)*5);
+	--space-l:calc(var(--space-m)*3);
+	--space-xl:calc(var(--space-m)*5);
 }
 
 /*-----------FONTS-------------*/
@@ -47,7 +48,7 @@
 body {
 	font-family: var(--base);
 	font-size: var(--base-type);
-	line-height: 1.6;
+	line-height: 2;
 	background: var(--color-light);
 	color: var(--color-dark);
 }
@@ -97,7 +98,7 @@ h1{
 	font-family:var(--display);
 	font-size: var(--type-xl);
 	text-transform: uppercase;
-	color: var(--color-fg);
+	color: var(--color-light);
 	mix-blend-mode: difference;
 	padding-block: var(--space-XL);
 	padding-inline: var(--space-M);
@@ -107,36 +108,36 @@ h1{
 }
 
 /* SUBHEADINGS */
-h2{
+h2 {
 	font-family: var(--display);
+	font-size: var(--type-l);
+	line-height: 1.1;                              /* scales with the font */
 	text-transform: uppercase;
-	margin-block: var(--space-M);
-	font-size: var(--type-L);
+	margin-block-start: var(--space-xl);
+	margin-block-end: var(--space-m);
 }
 
-h3{
+h3 {
 	font-family: var(--display);
+	font-size: var(--type-m);
+	line-height: 1.1;
 	text-transform: uppercase;
-	margin-block: var(--space-M);
-	font-size: var(--type-M);
+	margin-block-start: var(--space-l);
+	margin-block-end: var(--space-s);
 }
 
 /* ---------------------MAIN ARTICLE----------------- */
 
-main{
-	margin-block: var(--space-XL);
-}
+main {
+	padding-block: var(--space-l);
+	margin-inline: var(--gutter);
+	p {
+			margin-block-end: var(--space-m);
+		}
 
-article {
-	p{
-	max-width: 38rem;
-	margin-block:var(--space-M);
-	padding-inline: var(--space-M);
-	line-height: 1.6;
+	article {
 	}
 }
-
-
 
 
 
