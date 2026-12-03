@@ -213,13 +213,16 @@ footer{
 /* ------------------DESKTOP--------------------- */
 
 @media (min-width: 48rem) {
+
 	:root {
-		/* FONT SIZE */
-	--type-xs:clamp(0.9rem, 0.75vw, 0.5rem);
-	--type-m:clamp(1.5rem, 3vw, 3rem);
-	--type-l:clamp(4rem, 10vw, 5rem);
-	--type-xl:clamp(5rem, 10vw, 10rem);
-	--type-title:clamp(6rem, 12vw, 12rem);
+		--base-type: 1.125rem;
+		--type-xs: clamp(0.75rem, 0.8vw, 0.9rem);
+		--type-s: 1rem;
+		--type-m: clamp(1.25rem, 2vw, 1.75rem);
+		--type-l: clamp(2.5rem, 4vw, 3.5rem);
+		--type-xl: clamp(4rem, 8vw, 7.5rem);
+		--space-l: calc(var(--space-m) * 4);
+	}
 
 	/* SPACE */
 	--space-hero:calc(var(--space-m)*10);
@@ -256,6 +259,8 @@ footer{
 	}
 
 	main{
+		margin-inline:var(--space-l);
+		padding-inline:var(--space-xl);
 		p{
 			padding-inline:var(--space-XL);
 		}
