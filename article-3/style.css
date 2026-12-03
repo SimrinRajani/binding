@@ -5,3 +5,45 @@ header{
 		color: var(--color-dark);
 	}
 }
+
+blockquote{
+	cite {
+		display: block;
+		margin-top: var(--space-m);
+		font-family: var(--base);
+		font-size: var(--type-xs);
+		font-weight: 700;
+		letter-spacing: 0.15em;
+	}
+	&:nth-of-type(even) {
+	margin-inline-start: auto;
+	background: none;
+	color: var(--color-light);
+	border:0.1rem solid var(--color-light);
+	}
+}
+
+h2{
+	font-size: var(--type-l);
+	color: transparent;
+	-webkit-text-stroke: 0.08rem var(--color-light);
+}
+
+h1{
+	span:nth-child(even) {
+		color: transparent;
+		-webkit-text-stroke: 0.1rem var(--color-light);
+	}
+}
+
+article{
+	a{
+	text-decoration:underline;
+	text-decoration-thickness: 0.3rem;
+}
+mark{
+	font-weight: 900;
+	background:var(--color-dark);
+	color:var(--color-light);
+}
+}

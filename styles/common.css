@@ -125,7 +125,7 @@ h2 {
 h3 {
 	font-family: var(--display);
 	font-size: var(--type-m);
-	line-height: 1.1;
+	line-height: 1.4;
 	text-transform: uppercase;
 	margin-block-start: var(--space-l);
 	margin-block-end: var(--space-s);
@@ -153,17 +153,7 @@ main {
 	}
 
 	article {
-		a{
-			text-decoration: underline;
-			font-size: var(--type-m);
-		}
-		mark{
-			background:var(--color-light);
-			color:var(--color-dark);
-			padding-block: var(--space-xs);
-			font-weight: 700;
-			padding-inline:var(--space-xs);
-		}
+
 		blockquote {
 			margin-block: var(--space-xl);
 			margin-inline: var(--space-s);
@@ -175,15 +165,12 @@ main {
 			font-size: var(--type-m);
 			line-height: 1.6;
 			text-transform: uppercase;
-			>mark{
-				background:var(--color-dark);
-				color:var(--color-light);
-			}
 		}
 
 		i{
 			font-style: italic;
 		}
+		
 	}
 }
 
