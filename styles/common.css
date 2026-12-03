@@ -91,8 +91,8 @@ nav {
 /* LOGO — inline SVG, colored by the site's variables */
 .logo {
 	display: block;
-	inline-size: 4rem;
-	block-size: 4rem;
+	inline-size: clamp(2.5rem, 6vw, 4rem);
+	block-size: clamp(2.5rem, 6vw, 4rem);
 }
 
 .logo-light {
