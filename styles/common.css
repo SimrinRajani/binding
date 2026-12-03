@@ -85,6 +85,10 @@ nav {
 		border: none;
 		padding-inline: var(--space-m);
 	}
+	img {
+		display: block;
+		inline-size: 4rem;
+	}
 }
 
 /*------------------- HEADINGS -----------------------*/
@@ -170,7 +174,7 @@ main {
 		i{
 			font-style: italic;
 		}
-		
+
 	}
 }
 

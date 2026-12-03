@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Form/Function">
+	<title>Form/Function</title>
+	<defs>
+		<!-- the F/F letters, built from blocks -->
+		<g id="ff">
+			<!-- first F -->
+			<rect x="12" y="28" width="15" height="64"/>
+			<rect x="12" y="28" width="37" height="14"/>
+			<rect x="12" y="53" width="31" height="13"/>
+			<!-- slash -->
+			<polygon points="51,92 62,92 72,28 61,28"/>
+			<!-- second F -->
+			<rect x="75" y="28" width="15" height="64"/>
+			<rect x="75" y="28" width="37" height="14"/>
+			<rect x="75" y="53" width="31" height="13"/>
+		</g>
+		<!-- top half and bottom half of the square -->
+		<clipPath id="top"><rect width="120" height="60"/></clipPath>
+		<clipPath id="bottom"><rect y="60" width="120" height="60"/></clipPath>
+	</defs>
+
+	<!-- the split: light on top, dark below -->
+	<rect width="120" height="60" fill="#F3F4ED"/>
+	<rect y="60" width="120" height="60" fill="#0D0C0C"/>
+
+	<!-- letters flip colour across the split -->
+	<use href="#ff" fill="#0D0C0C" clip-path="url(#top)"/>
+	<use href="#ff" fill="#F3F4ED" clip-path="url(#bottom)"/>
+
+	<!-- thin dark frame so it holds its edge on a light background -->
+	<rect x="1.5" y="1.5" width="117" height="117" fill="none" stroke="#0D0C0C" stroke-width="3"/>
+</svg>
