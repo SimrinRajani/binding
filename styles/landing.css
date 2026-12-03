@@ -3,3 +3,31 @@ nav {
 	background: var(--color-dark);
 	color: var(--color-light);
 }
+
+main{
+	ul {
+  display: grid;
+  gap: var(--space-l);
+}
+	li{
+		border: 0.2rem solid var(--color-light);
+		padding-block-start:0;
+		padding-block-end:var(--space-m);
+		padding-inline:var(--space-l);
+		margin-inline:var(--space-l);
+	}
+
+	i{
+		font-style: italic;
+	}
+	blockquote{
+		font-size: var(--type-m);
+		text-transform: uppercase;
+		margin-block-end: var(--space-l);
+	}
+}
+
+h1{
+	padding-block-start: var(--space-xxl);
+}
+
