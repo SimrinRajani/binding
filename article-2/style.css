@@ -9,7 +9,6 @@ header{
 article{
 a{
 			text-decoration: underline;
-			font-size: var(--type-m);
 		}
 		mark{
 			background:var(--color-light);

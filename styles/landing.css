@@ -28,9 +28,7 @@ main{
 	}
 }
 
-header{
-	padding-block: var(--space-xxl);
-}
+
 
 .intro{
 	color: var(--color-dark);
@@ -93,5 +91,56 @@ header{
 	font-size: var(--type-m);
 	border:0.2rem solid var(--color-light);
 	padding-inline: var(--space-l);
+}
+
+@media (width > 800px) {
+
+	nav a {
+		&:hover, &:focus-visible {
+			background: var(--color-light);
+			color: var(--color-dark);
+		}
+	}
+
+	header{
+	padding-block-start: var(--space-m);
+	padding-block-end: var(--space-m);
+	img {
+		display: block;
+		margin-inline: auto;
+	}
+}
+
+	main {
+		padding-block-start: 0;
+		margin-inline: var(--space-l);
+		padding-inline: 0;
+
+		p {
+			padding-inline: 0;
+			margin-block: var(--space-s);
+		}
+
+		ul {
+			grid-template-columns: repeat(3, 1fr);
+		}
+
+		li {
+			margin-inline: 0;
+			padding: var(--space-m);
+		}
+
+		li h3 {
+			margin-block-start: 0;
+		}
+	}
+
+	.intro{
+	padding-inline:var(--space-xxl);
+	padding-block-end: var(--space-xl);
+	p{
+		margin-block: var(--space-m);
+	}
+	}
 }
 

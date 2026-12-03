@@ -67,6 +67,7 @@ nav {
 	ul {
 		display: flex;
 		gap: calc(var(--space-s) * 0.5);
+		align-items: center;
 	}
 
 	a {
@@ -96,9 +97,9 @@ nav {
 
 /* HERO TITLE */
 header{
-	padding-block: var(--space-xxl);
 	padding-inline: var(--space-m);
 	text-transform: uppercase;
+	padding-block: var(--space-xxl);
 
 
 	h1{
@@ -147,7 +148,7 @@ main {
 
 	>a{
 		padding: var(--space-m);
-		border: 2px solid var(--color-light);
+		border: 0.1rem solid var(--color-light);
 		display: block;
   		width: fit-content;
   		margin-inline: auto;
@@ -194,7 +195,7 @@ footer{
 
 	>a{
 		padding: var(--space-m);
-		border: 2px solid var(--color-light);
+		border: 0.1rem solid var(--color-light);
 		text-transform: uppercase;
 		font-size: var(--type-s);
 		margin-block: var(--space-xxl);
@@ -212,57 +213,64 @@ footer{
 
 /* ------------------DESKTOP--------------------- */
 
-@media (min-width: 48rem) {
+@media (width>800px) {
 
 	:root {
-		--base-type: 1.125rem;
+		/* FONT SIZE */
+		--base-type: 1.3rem;
 		--type-xs: clamp(0.75rem, 0.8vw, 0.9rem);
 		--type-s: 1rem;
 		--type-m: clamp(1.25rem, 2vw, 1.75rem);
-		--type-l: clamp(2.5rem, 4vw, 3.5rem);
+		--type-l: clamp(2.5rem, 4vw, 3rem);
 		--type-xl: clamp(4rem, 8vw, 7.5rem);
 		--space-l: calc(var(--space-m) * 4);
-	}
 
-	/* SPACE */
-	--space-hero:calc(var(--space-m)*10);
-	--space-heading:calc(var(--space-m)*4);
-	--space-nav:calc(var(--space-m)*2);
-	--gutter:calc(var(--space-m)*0.05);
-	--space-s:calc(var(--space-m)*0.5);;
-	--space-m:1rem;
-	--space-l:calc(var(--space-m)*5);
+		/* SPACE */
+		--space-hero:calc(var(--space-m)*10);
+		--space-heading:calc(var(--space-m)*4);
+		--space-nav:calc(var(--space-m)*2);
+		--gutter:calc(var(--space-m)*0.05);
+		--space-s:calc(var(--space-m)*0.5);;
+		--space-m:1rem;
+		--space-l:calc(var(--space-m)*5);
 	}
 
 	/*----------- NAV DESKTOP -------------*/
 
 	header {
-		padding: var(--space-M);
+		padding-inline: var(--space-xl);
 	}
 
 	nav {
+		padding-inline: var(--space-l);
 
-		a{
+		li:first-child {
+			margin-right: auto;
+		}
+
+		a {
+			font-size: var(--type-s);
 			margin-inline: var(--space-s);
 
-			&:hover, &:focus-visible {
-				background: var(--color-light);
-				color: var(--color-dark);
-			}
-		}
-		li:first-child a {
 			&:hover, &:focus-visible {
 				background: var(--color-dark);
 				color: var(--color-light);
 			}
 		}
+
+		li:first-child a {
+			&:hover, &:focus-visible {
+				background: none;
+			}
+		}
 	}
 
 	main{
-		margin-inline:var(--space-l);
+		margin-inline:var(--space-xl);
 		padding-inline:var(--space-xl);
 		p{
-			padding-inline:var(--space-XL);
+			padding-inline:var(--space-xl);
+			margin-block:var(--space-l);
 		}
 
 	}
