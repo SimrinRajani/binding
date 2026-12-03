@@ -7,19 +7,19 @@ header{
 }
 
 article{
-a{
-			text-decoration: underline;
-		}
-		mark{
-			background:var(--color-light);
-			color:var(--color-dark);
-			padding-block: var(--space-xs);
-			font-weight: 700;
-			padding-inline:var(--space-xs);
-		}
-		blockquote>mark{
-				background:var(--color-dark);
-				color:var(--color-light);
-			}
-		}
+	a{
+	text-decoration: underline;
+	}
+	mark{
+	background:var(--color-light);
+	color:var(--color-dark);
+	padding-block: var(--space-xs);
+	font-weight: 700;
+	padding-inline:var(--space-xs);
+	}
+	blockquote>mark{
+	background:var(--color-dark);
+	color:var(--color-light);
+	}
+}
 
