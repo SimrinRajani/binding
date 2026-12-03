@@ -22,8 +22,8 @@
 	--space-s:calc(var(--space-m)*0.5);
 	--space-m:1rem;
 	--space-l:calc(var(--space-m)*3);
-	--space-xl:calc(var(--space-m)*5);
-	--space-xxl:calc(var(--space-m)*8);
+	--space-xl:calc(var(--space-m)*6);
+	--space-xxl:calc(var(--space-m)*9);
 }
 
 /*-----------FONTS-------------*/
@@ -118,8 +118,8 @@ h2 {
 	font-size: var(--type-l);
 	line-height: 1.1;
 	text-transform: uppercase;
-	margin-block-start: var(--space-xl);
-	margin-block-end: var(--space-m);
+	margin-block-start: var(--space-xxl);
+	margin-block-end: var(--space-l);
 }
 
 h3 {
@@ -138,7 +138,7 @@ main {
 	margin-inline: var(--gutter);
 
 	p {
-			margin-block-end: var(--space-l);
+			margin-block-end: var(--space-m);
 		}
 
 	>a{
@@ -149,7 +149,7 @@ main {
   		margin-inline: auto;
 		text-transform: uppercase;
 		font-size: var(--type-s);
-		margin-block-end: var(--space-xl);
+		margin-block-end: var(--space-l);
 	}
 
 	article {
@@ -165,7 +165,7 @@ main {
 			padding-inline:var(--space-xs);
 		}
 		blockquote {
-			margin-block: var(--space-xxl);
+			margin-block: var(--space-xl);
 			margin-inline: var(--space-s);
 			padding-block: var(--space-l);
 			padding-inline: var(--space-l);
@@ -184,35 +184,37 @@ main {
 		i{
 			font-style: italic;
 		}
-
-
 	}
+}
 
 
 
 /* ----------------FOOTER------------------------ */
 footer{
+	margin-inline: var(--space-m);
 	section {
-		margin-block-start: var(--space-XL);
-		padding-inline: var(--space-M);
+		margin-block-start: var(--space-xl);
 		p{
 			display: flex;
 			flex-direction: column;
+			text-transform: uppercase;
 		}
 	}
 
-
-
-	a {
-		padding: var(--space-S);
-		margin-inline:var(--space-M);
-		font-family: var(--display);
-		font-size: var(--type-S);
+	>a{
+		padding: var(--space-m);
+		border: 2px solid var(--color-light);
 		text-transform: uppercase;
-		text-decoration: none;
-		color: var(--color-fg);
-		background: var(--color-bg);
-		border: var(--color-fg) 0.2rem solid;
+		font-size: var(--type-s);
+		margin-block: var(--space-xxl);
+	}
+
+	#name{
+		font-size: var(--type-xl);
+		font-family: var(--display);
+		text-transform: uppercase;
+		line-height:3rem;
+		margin-block:var(--space-l);
 	}
 }
 
