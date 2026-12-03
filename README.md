@@ -16,12 +16,10 @@ The core text is the reading from the earlier *Manuscript* project, Michael Rock
 Together the three essays form a theme: **form vs function**. Rock looks at how design works on feeling, Kapor argues for design that serves the people using it, and Schwulst opens up what a website can be.
  
 ## The articles
- 
-| Page | Essay | Author |
-| --- | --- | --- |
-| **Responsibility** | *A Software Design Manifesto* | Mitchell Kapor |
-| **Tension** | *Hooked on a Feeling* | Michael Rock |
-| **Possibility** | *My Website Is a Shifting House Next to a River of Knowledge. What Could Yours Be?* | Laurel Schwulst |
+
+- **Responsibility** *A Software Design Manifesto* Mitchell Kapor 
+- **Tension** *Hooked on a Feeling* Michael Rock
+- **Possibility** *My Website Is a Shifting House Next to a River of Knowledge. What Could Yours Be?* Laurel Schwulst
  
 Each article links back to its original source.
  
