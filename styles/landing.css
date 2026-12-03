@@ -8,6 +8,7 @@ main{
 	ul {
   display: grid;
   gap: var(--space-l);
+  padding-block-start:var(--space-xl);
 }
 	li{
 		border: 0.2rem solid var(--color-light);
@@ -23,11 +24,12 @@ main{
 	blockquote{
 		font-size: var(--type-m);
 		text-transform: uppercase;
-		margin-block-end: var(--space-l);
+		margin-block-end: var(--space-m);
 	}
 }
 
-h1{
-	padding-block-start: var(--space-xxl);
+header{
+	padding-block: var(--space-xxl);
 }
+
 
