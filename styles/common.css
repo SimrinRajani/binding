@@ -9,6 +9,7 @@
 
 	/* FONT SIZE */
 	--base-type:1rem;
+	--type-m:calc(var(--base-type)*1.2);
 	--type-xs:calc(var(--base-type)*0.7);
 	--type-s:calc(var(--base-type)*0.875);
 	--type-l:calc(var(--base-type)*2);
@@ -91,19 +92,23 @@ nav {
 
 /* HERO TITLE */
 header{
-h1{
-	font-family:var(--display);
-	font-size: var(--type-xl);
-	line-height: 1;
-	text-transform: uppercase;
-	color: var(--color-light);
-	mix-blend-mode: difference;
 	padding-block: var(--space-xxl);
 	padding-inline: var(--space-m);
-	span {
-		display: block;
+	text-transform: uppercase;
+
+
+	h1{
+		font-family:var(--display);
+		font-size: var(--type-xl);
+		line-height: 1;
+		color: var(--color-light);
+		padding-block: var(--space-m);
+		mix-blend-mode: difference;
+
+		span {
+			display: block;
+		}
 	}
-}
 }
 
 
@@ -131,25 +136,41 @@ h3 {
 main {
 	padding-block: var(--space-l);
 	margin-inline: var(--gutter);
+
 	p {
 			margin-block-end: var(--space-m);
 		}
 
-	article {
+	>a{
+		padding: var(--space-m);
+		border: 2px solid var(--color-light);
+		display: block;
+  		width: fit-content;
+  		margin-inline: auto;
+		text-transform: uppercase;
+		font-size: var(--type-s);
+		margin-block-end: var(--space-l);
 	}
 
-	blockquote {
-	margin-block: var(--space-l);                  /* 48px above and below */
-	margin-inline-start: calc(var(--gutter) * -1); /* pulls it past the gutter to the screen edge */
-	width: calc(90% + var(--gutter));              /* stops short of the right side */
-	padding: var(--space-l) var(--space-m) var(--space-l) var(--gutter);
-	background: var(--color-dark);
-	color: var(--color-light);
-	font-family: var(--display);
-	font-size: var(--type-m);                      /* 24px */
-	line-height: 1.15;
-	text-transform: uppercase;
-}
+	article {
+		a{
+			text-decoration: underline;
+			font-size: var(--type-m);
+		}
+		blockquote {
+			margin-block: var(--space-xl);
+			margin-inline: var(--space-m);
+			padding-block: var(--space-l);
+			padding-inline: var(--space-l);
+			background: var(--color-light);
+			color: var(--color-dark);
+			font-family: var(--display);
+			font-size: var(--type-m);
+			line-height: 1.4;
+			text-transform: uppercase;
+		}
+		
+	}
 
 
 

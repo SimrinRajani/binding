@@ -1,0 +1,7 @@
+header{
+	background:linear-gradient( to bottom, var(--color-light) 0 50%, var(--color-dark)50% 100%);
+
+	> p:first-child {
+		color: var(--color-dark);
+	}
+}
