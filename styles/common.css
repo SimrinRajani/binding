@@ -86,12 +86,28 @@ nav {
 		border: none;
 		padding-inline: var(--space-m);
 	}
-	img {
-		display: block;
-		inline-size: 3.3rem;
-	}
 }
 
+/* LOGO — inline SVG, colored by the site's variables */
+.logo {
+	display: block;
+	inline-size: 4rem;
+	block-size: 4rem;
+}
+
+.logo-light {
+	fill: var(--color-light);
+}
+
+.logo-dark {
+	fill: var(--color-dark);
+}
+
+.logo-frame {
+	fill: none;
+	stroke: var(--color-dark);
+	stroke-width: 3;
+}
 /*------------------- HEADINGS -----------------------*/
 
 

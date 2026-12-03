@@ -15,7 +15,45 @@
 	<body>
 		<nav>
 			<ul>
-				<li><a href="../"><img src="../images/FF logo.svg" alt="logo"></a></li>
+				<li><a href="../">
+					<svg class="logo" viewBox="0 0 120 120">
+			<title>Form/Function home</title>
+			<defs>
+				<!-- top half and bottom half -->
+				<clipPath id="logo-top"><rect width="120" height="60"/></clipPath>
+				<clipPath id="logo-bottom"><rect y="60" width="120" height="60"/></clipPath>
+			</defs>
+
+			<!-- the split: light on top, dark below -->
+			<rect class="logo-light" width="120" height="60"/>
+			<rect class="logo-dark" y="60" width="120" height="60"/>
+
+			<!-- F/F, top half: dark letters on light -->
+			<g class="logo-dark" clip-path="url(#logo-top)">
+				<rect x="12" y="28" width="15" height="64"/>
+				<rect x="12" y="28" width="37" height="14"/>
+				<rect x="12" y="53" width="31" height="13"/>
+				<polygon points="51,92 62,92 72,28 61,28"/>
+				<rect x="75" y="28" width="15" height="64"/>
+				<rect x="75" y="28" width="37" height="14"/>
+				<rect x="75" y="53" width="31" height="13"/>
+			</g>
+
+			<!-- F/F, bottom half: light letters on dark -->
+			<g class="logo-light" clip-path="url(#logo-bottom)">
+				<rect x="12" y="28" width="15" height="64"/>
+				<rect x="12" y="28" width="37" height="14"/>
+				<rect x="12" y="53" width="31" height="13"/>
+				<polygon points="51,92 62,92 72,28 61,28"/>
+				<rect x="75" y="28" width="15" height="64"/>
+				<rect x="75" y="28" width="37" height="14"/>
+				<rect x="75" y="53" width="31" height="13"/>
+			</g>
+
+			<!-- thin frame -->
+			<rect class="logo-frame" x="1.5" y="1.5" width="117" height="117"/>
+		</svg>
+				</a></li>
 				<li><a href="../article-1/">Responsibility</a></li>
 				<li><a href="../article-2/">Tension</a></li>
 				<li><a href="../article-3/">Possibility</a></li>
