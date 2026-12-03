@@ -1,1 +1,17 @@
 
+article{
+a{
+	text-decoration: underline;
+	font-size: var(--base-type);
+}
+
+mark{
+	font-weight: 900;
+	background:var(--color-dark);
+	color:var(--color-light);
+}
+
+blockquote {
+	text-align:center;
+}
+}
