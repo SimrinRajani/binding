@@ -49,8 +49,8 @@ body {
 	font-family: var(--base);
 	font-size: var(--base-type);
 	line-height: 2;
-	background: var(--color-light);
-	color: var(--color-dark);
+	background: var(--color-dark);
+	color: var(--color-light);
 }
 
 /* F/F LOGO WILL BE AN SVG */
@@ -61,8 +61,8 @@ nav {
 	top: 0;
 	z-index: 10;
 	padding-inline: var(--space-s);
-	background: var(--color-dark);
-	color: var(--color-light);
+	background: var(--color-light);
+	color: var(--color-dark);
 	padding-block: var(--space-m);
 
 	ul {
@@ -80,8 +80,6 @@ nav {
 		white-space: nowrap;
 		text-transform: uppercase;
 		text-decoration: none;
-		color: var(--color-light);
-		border: 0.1rem solid var(--color-light);
 	}
 
 	li:first-child a {
@@ -137,6 +135,18 @@ main {
 
 	article {
 	}
+
+	blockquote {
+	margin-block: var(--space-l);                  /* 48px above and below */
+	margin-inline-start: calc(var(--gutter) * -1); /* pulls it past the gutter to the screen edge */
+	width: calc(90% + var(--gutter));              /* stops short of the right side */
+	padding: var(--space-l) var(--space-m) var(--space-l) var(--gutter);
+	background: var(--color-dark);
+	color: var(--color-light);
+	font-family: var(--display);
+	font-size: var(--type-m);                      /* 24px */
+	line-height: 1.15;
+	text-transform: uppercase;
 }
 
 
