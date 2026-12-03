@@ -1,0 +1,4 @@
+h1{
+	padding-block: var(--space-xl);
+	padding-inline: var(--space-m);
+}

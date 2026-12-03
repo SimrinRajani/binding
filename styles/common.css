@@ -9,22 +9,20 @@
 
 	/* FONT SIZE */
 	--base-type:1rem;
-	--type-xs:calc(var(--base-type)*0.75);
-	--type-m:calc(var(--base-type)*1.5);
+	--type-xs:calc(var(--base-type)*0.7);
+	--type-s:calc(var(--base-type)*0.875);
 	--type-l:calc(var(--base-type)*2);
-	--type-xl:calc(var(--base-type)*4.5);
-	--type-title:calc(var(--base-type)*6);
+	--type-xl:calc(var(--base-type)*3);
 
 	/* SPACE */
 	--space-hero:calc(var(--space-m)*10);
-	--space-heading:calc(var(--space-m)*4);
-	--space-nav:calc(var(--space-m)*2);
 	--gutter:calc(var(--space-m)*0.5);
-	--space-xs:calc(var(--space-m)*0.005);
+	--space-xs:calc(var(--space-m)*0.15);
 	--space-s:calc(var(--space-m)*0.5);
 	--space-m:1rem;
 	--space-l:calc(var(--space-m)*3);
 	--space-xl:calc(var(--space-m)*5);
+	--space-xxl:calc(var(--space-m)*9);
 }
 
 /*-----------FONTS-------------*/
@@ -38,7 +36,7 @@
 .open-sans{
   font-family: "Open Sans", sans-serif;
   font-optical-sizing: auto;
-  font-weight: <weight>;
+  font-weight: 400;
   font-style: normal;
   font-variation-settings:
     "wdth" 100;
@@ -90,20 +88,24 @@ nav {
 
 /*------------------- HEADINGS -----------------------*/
 
-/* HERO TITLE */
 
+/* HERO TITLE */
+header{
 h1{
 	font-family:var(--display);
 	font-size: var(--type-xl);
+	line-height: 1;
 	text-transform: uppercase;
 	color: var(--color-light);
 	mix-blend-mode: difference;
-	padding-block: var(--space-XL);
-	padding-inline: var(--space-M);
+	padding-block: var(--space-xxl);
+	padding-inline: var(--space-m);
 	span {
-		display: block;              /* each span gets its own line */
+		display: block;
 	}
 }
+}
+
 
 /* SUBHEADINGS */
 h2 {
