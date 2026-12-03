@@ -8,7 +8,7 @@ main{
 	ul {
   display: grid;
   gap: var(--space-l);
-  padding-block-start:var(--space-xl);
+  padding-block:var(--space-xl);
 }
 	li{
 		border: 0.2rem solid var(--color-light);
@@ -32,4 +32,66 @@ header{
 	padding-block: var(--space-xxl);
 }
 
+.intro{
+	color: var(--color-dark);
+	background: var(--color-light);
+	padding:var(--space-m);
+	margin-block-start:var(--space-m);
+}
+
+.colophon{
+	margin-block:var(--space-xxl);
+	i{
+	text-transform:uppercase;
+	font-family: var(--display);
+	font-size: var(--type-l);
+	font-style: normal;
+	color: transparent;
+	-webkit-text-stroke: 0.05rem var(--color-light);
+}
+	mark{
+	text-transform:uppercase;
+	font-family: var(--display);
+	font-size: var(--type-l);
+	font-style: normal;
+	color: var(--color-dark);
+	background: var(--color-light);
+	padding-inline: var(--space-m)
+	}
+
+	b{
+	text-transform:uppercase;
+	font-family: var(--display);
+	font-size: var(--type-l);
+	font-style: normal;
+	}
+
+
+}
+
+.display-font{
+	font-family: var(--display);
+	text-transform: uppercase;
+	font-size: var(--type-l)
+}
+
+.base-font{
+	font-family: var(--base);
+	font-size: var(--type-l)
+}
+
+.color-light{
+	font-family: var(--display);
+	font-size: var(--type-m);
+	background:var(--color-light);
+	color:var(--color-dark);
+	padding-inline: var(--space-l);
+}
+
+.color-dark{
+	font-family: var(--display);
+	font-size: var(--type-m);
+	border:0.2rem solid var(--color-light);
+	padding-inline: var(--space-l);
+}
 
