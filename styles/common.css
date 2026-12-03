@@ -222,7 +222,7 @@ footer{
 		--type-s: 1rem;
 		--type-m: clamp(1.25rem, 2vw, 1.75rem);
 		--type-l: clamp(2.5rem, 4vw, 3rem);
-		--type-xl: clamp(4rem, 8vw, 7.5rem);
+		--type-xl: clamp(4rem, 8vw, 5.5rem);
 		--space-l: calc(var(--space-m) * 4);
 
 		/* SPACE */
@@ -239,6 +239,8 @@ footer{
 
 	header {
 		padding-inline: var(--space-xl);
+		padding-block-start: var(--space-m);
+		padding-block-end: var(--space-m);
 	}
 
 	nav {
